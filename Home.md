@@ -1,7 +1,7 @@
 # A Very Brief ROS Tutorial
 
 ## Installing ROS
-Here is the documentation for installation of [Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) and [Jade](http://wiki.ros.org/jade/Installation/Ubuntu).
+Here is the documentation for installation of [Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) and [Jade](http://wiki.ros.org/jade/Installation/Ubuntu). You can also install the latest version, but the codes in this tutorial are only tested with **Indigo** and **Jade**.
 
 ## Installing Catkin Command Line Tools
 Here is the documentation for [catkin_tools](https://catkin-tools.readthedocs.io/en/latest/index.html).

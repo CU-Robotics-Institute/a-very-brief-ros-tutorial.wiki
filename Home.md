@@ -164,10 +164,22 @@ source ~/catkin_ws/devel/setup.bash
 rosrun turtlesim turtle_teleop_key
 ```
 
+Enjoy playing with the lovely little turtle.
+
 ## 3. Video Pipeline
+Install some dependents
+```Shell
+sudo apt-get install libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev
+```
+
 Clone the package from GitHub.
 ```Shell
+# add ROS environment variables to your current bash session (modify indigo to jade if you are using jade)
+source /opt/ros/indigo/setup.bash
+# clone packages from github
 cd ~/catkin_ws/src
+git clone https://github.com/ros-drivers/gscam.git
 git clone https://github.com/zrwang/hauppauge.git
+# build the package
 catkin build hauppauge
 ```

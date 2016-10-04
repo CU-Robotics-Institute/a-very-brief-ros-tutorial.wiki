@@ -43,7 +43,7 @@ int main(int argc, char** argv) {
 }
 ```
 
-Now you should have a similar architecture as follows
+Now you should have a similar architecture tree as follows.
 ```Shell
 my_catkin_ws/
 └── src

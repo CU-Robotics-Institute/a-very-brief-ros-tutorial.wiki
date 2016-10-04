@@ -56,10 +56,18 @@ my_catkin_ws/
             └── hello_world_node.cpp
 ``` 
 
-Now you are ready to compile the ROS package by catkin tools using following command.
+Now you are ready to compile the ROS package by catkin tools using the following command.
 ```Shell
 catkin build
 ```
+
+After compiling the the package, you can launch the ROS node. Please do remember to launch the roscore before executing the node.
+```Shell
+rosrun hello_world hello_world_node
+```
+
+By running the node, you should be able to observe the following results in you terminal.
+
 
 ## Turtlesim
 

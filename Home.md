@@ -43,7 +43,7 @@ int main(int argc, char** argv) {
 }
 ```
 
-Now you should have a similar architecture tree as follows.
+You should have a similar architecture tree as follows.
 ```Shell
 my_catkin_ws/
 └── src
@@ -56,8 +56,9 @@ my_catkin_ws/
             └── hello_world_node.cpp
 ``` 
 
+Now you are ready to compile the ROS package by catkin tools using following command.
 ```Shell
-cd src
+catkin build
 ```
 
 ## Turtlesim

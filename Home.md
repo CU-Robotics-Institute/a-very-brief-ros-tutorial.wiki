@@ -1,12 +1,15 @@
 # A Very Brief ROS Tutorial
 
-## Installing ROS
+## 0.0 Installing Debian-based Linux distributions like Ubuntu.
+Theoretically, you install ROS under any Debian-based Linux distributions. However, this tutorial is tested under [Ubuntu 14.04 LTS](http://releases.ubuntu.com/14.04/).
+
+## 0.1 Installing ROS
 Here is the documentation for installation of [Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) and [Jade](http://wiki.ros.org/jade/Installation/Ubuntu). You can also install the latest version, but the codes in this tutorial are only tested with **Indigo** and **Jade**.
 
-## Installing Catkin Command Line Tools
+## 0.1 Installing Catkin Command Line Tools
 Here is the documentation for [catkin_tools](https://catkin-tools.readthedocs.io/en/latest/index.html).
 
-## Hellow World
+## 1. Hellow World
 Open a terminal window (ctrl+alt+t). Copy and paste the following codes to your terminal.
 ```Shell
 # create catkin workspace
@@ -69,7 +72,7 @@ rosrun hello_world hello_world_node
 By running the node, you should be able to observe the following results in you terminal.
 
 
-## Turtlesim
+## 2. Turtlesim
 
-## Video Pipeline
+## 3. Video Pipeline
 

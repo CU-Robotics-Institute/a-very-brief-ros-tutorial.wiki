@@ -166,6 +166,13 @@ rosrun turtlesim turtle_teleop_key
 
 Enjoy playing with the lovely little turtle.
 
+Using the following tools can help you to have a better understanding of the topology ROS nodes.
+```Shell
+rosnode [ping|list|info]
+rostopic [echo|pub|hz|info|list|type]
+rosrun rqt_graph rqt_graph
+```
+
 ## 3. Video Pipeline
 Install some dependents
 ```Shell

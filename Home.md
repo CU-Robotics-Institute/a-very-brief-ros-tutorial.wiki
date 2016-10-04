@@ -126,15 +126,42 @@ cd ~/catkin_ws/src
 # clone the repository from github, and copy the specific package to the package source directory
 git clone https://github.com/ros/ros_tutorials.git
 cp -r ros_tutorials/turtlesim/ .
+# delete unnecessary files
+rm -rf ros_tutorials
 ```
 
 Build the package.
 ```Shell
-#
 # add ROS environment variables to your current bash session (modify indigo to jade if you are using jade)
 source /opt/ros/indigo/setup.bash
 # build the package
 catkin build turtlesim
+```
+
+Open three terminals, and add catkin workspace environment variables to each of them.
+
+Terminal 1:
+```Shell
+# add catkin workspace environment variables to your current bash session
+source ~/catkin_ws/devel/setup.bash
+# launch roscore
+roscore
+```
+
+Terminal 2:
+```Shell
+# add catkin workspace environment variables to your current bash session
+source ~/catkin_ws/devel/setup.bash
+# run graphic turtle simulator node
+rosrun turtlesim turtlesim_node
+```
+
+Terminal 3:
+```Shell
+# add catkin workspace environment variables to your current bash session
+source ~/catkin_ws/devel/setup.bash
+# run teleoperate keyboard node
+rosrun turtlesim turtle_teleop_key
 ```
 
 ## 3. Video Pipeline

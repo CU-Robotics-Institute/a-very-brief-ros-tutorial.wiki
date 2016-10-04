@@ -204,3 +204,5 @@ source ~/catkin_ws/devel/setup.bash
 # run rqt_image_view
 rosrun rqt_image_view rqt_image_view
 ```
+
+Here is a very useful [tutorial](https://github.com/jhu-dvrk/dvrk-ros/blob/feature-ecm/dvrk_robot/video.md) about streaming video from endoscope.

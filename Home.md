@@ -22,7 +22,7 @@ catkin init --workspace .
 cd src
 catkin create pkg --rosdistro indigo -c roscpp rospy -l BSD -m maintainer_name maintainer_email@example.com -a author_name author_email@example.com hello_world
 ```
-Open your favorite editor (eg. Emacs) to edit the package.xml and CMakeLists.txt files if you did something wrong when you created the package or you want to add more information.
+Open your favorite editor (e.g.,. Emacs) to edit the package.xml and CMakeLists.txt files if you did something wrong when you created the package, or you want to add more information.
 
 Create **hello_world_node.cpp** file with following contents.
 ```C++
@@ -189,5 +189,13 @@ Launch the video pipeline.
 # add catkin workspace environment variables to your current bash session
 source ~/catkin_ws/devel/setup.bash
 # launch video pipeline
-roslaunch hauppauge 
+roslaunch hauppauge mono.launch
+```
+
+You can observe what this launch file does by using **rqt_image_view** package in another terminal console.
+```Shell
+# add catkin workspace environment variables to your current bash session
+source ~/catkin_ws/devel/setup.bash
+# run rqt_image_view
+rosrun rqt_image_view rqt_image_view
 ```

@@ -1,5 +1,3 @@
-# A Very Brief ROS Tutorial
-
 ## 0.0 Installing Debian-based Linux distributions like Ubuntu.
 Theoretically, you can install ROS under any Debian-based Linux distributions. However, this tutorial is tested under [Ubuntu 14.04 LTS](http://releases.ubuntu.com/14.04/).
 
@@ -89,12 +87,12 @@ You should have a similar architecture tree as follows.
 my_catkin_ws/
 └── src
     └── hello_world
-        ├── CMakeLists.txt
+        ├── CMakeLists.txt [modified]
         ├── include
         │   └── hello_world
-        ├── package.xml
+        ├── package.xml [modified]
         └── src
-            └── hello_world_node.cpp
+            └── hello_world_node.cpp [created]
 ``` 
 
 Now you are ready to compile the ROS package by catkin tools using the following command.
@@ -166,7 +164,7 @@ rosrun turtlesim turtle_teleop_key
 
 Enjoy playing with the lovely little turtle.
 
-Using the following tools can help you to have a better understanding of the topology ROS nodes.
+Using the following tools can help you to have a better understanding of the topology of the running ROS nodes.
 ```Shell
 rosnode [ping|list|info]
 rostopic [echo|pub|hz|info|list|type]

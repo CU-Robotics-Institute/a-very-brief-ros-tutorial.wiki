@@ -70,9 +70,24 @@ rosrun hello_world hello_world_node
 ```
 
 By running the node, you should be able to observe the following results in you terminal.
-
+```Shell
+blablabla
+```
 
 ## 2. Turtlesim
+Clone the package from GitHub.
+```Shell
+# change directory to the package src folder
+cd ~/catkin_ws/src
+git clone https://github.com/ros/ros_tutorials.git
+cp 
+catkin build turtlesim
+```
 
 ## 3. Video Pipeline
-
+Clone the package from GitHub.
+```Shell
+cd ~/catkin_ws/src
+git clone https://github.com/zrwang/hauppauge.git
+catkin build hauppauge
+```

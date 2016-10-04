@@ -1,7 +1,7 @@
 # A Very Brief ROS Tutorial
 
 ## 0.0 Installing Debian-based Linux distributions like Ubuntu.
-Theoretically, you install ROS under any Debian-based Linux distributions. However, this tutorial is tested under [Ubuntu 14.04 LTS](http://releases.ubuntu.com/14.04/).
+Theoretically, you can install ROS under any Debian-based Linux distributions. However, this tutorial is tested under [Ubuntu 14.04 LTS](http://releases.ubuntu.com/14.04/).
 
 ## 0.1 Installing ROS
 Here is the documentation for installation of [Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) and [Jade](http://wiki.ros.org/jade/Installation/Ubuntu). You can also install the latest version, but the codes in this tutorial are only tested with **Indigo** and **Jade**.
@@ -91,7 +91,7 @@ my_catkin_ws/
     └── hello_world
         ├── CMakeLists.txt
         ├── include
-        │   └── hello_world
+        │   └── hello_world
         ├── package.xml
         └── src
             └── hello_world_node.cpp
@@ -105,7 +105,7 @@ source /opt/ros/indigo/setup.bash
 catkin build hello_world
 ```
 
-After compiling the package, you can launch the ROS node. Please do remember to launch the **roscore** before executing the node.
+After compiling the package, you can launch the ROS node. Please do remember to start a the **roscore** before executing the node.
 ```Shell
 # add catkin workspace environment variables to your current bash session
 source ~/catkin_ws/devel/setup.bash
@@ -160,7 +160,7 @@ Terminal 3:
 ```Shell
 # add catkin workspace environment variables to your current bash session
 source ~/catkin_ws/devel/setup.bash
-# run teleoperate keyboard node
+# run teleoperation keyboard node
 rosrun turtlesim turtle_teleop_key
 ```
 
@@ -182,4 +182,12 @@ git clone https://github.com/ros-drivers/gscam.git
 git clone https://github.com/zrwang/hauppauge.git
 # build the package
 catkin build hauppauge
+```
+
+Launch the video pipeline.
+```Shell
+# add catkin workspace environment variables to your current bash session
+source ~/catkin_ws/devel/setup.bash
+# launch video pipeline
+roslaunch hauppauge 
 ```

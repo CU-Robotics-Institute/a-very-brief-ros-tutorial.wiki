@@ -19,6 +19,8 @@ catkin init --workspace .
 # create ros package (hello_world)
 cd src
 catkin create pkg --rosdistro indigo -c roscpp rospy -l BSD -m maintainer_name maintainer_email@example.com -a author_name author_email@example.com hello_world
+＃ change working directory to source folder under package folder
+cd hello_world/src
 ```
 Open your favorite editor (e.g.,. Emacs) to edit the package.xml and CMakeLists.txt files if you did something wrong when you created the package, or you want to add more information.
 
@@ -117,6 +119,11 @@ By running the node, you should be able to observe the following results in your
 ```
 
 ## 2. Turtlesim
+Install some dependents.
+```Shell
+sudo apt-get install qt5-default
+```
+
 Clone the package from GitHub.
 ```Shell
 # change directory to the package src folder

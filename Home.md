@@ -8,7 +8,7 @@ Here is the documentation for installation of [Indigo](http://wiki.ros.org/indig
 Here is the documentation for [catkin_tools](https://catkin-tools.readthedocs.io/en/latest/index.html).
 
 ## 1. Hellow World
-Open a terminal window (ctrl+alt+t). Copy and paste the following codes to your terminal. Please modify the maintainer's name and email, and also the author's name and email.
+Open a terminal (ctrl+alt+t). Copy and paste the following codes into your terminal. Please modify the maintainer's name and email, and also the author's name and email.
 ```Shell
 # create catkin workspace
 cd ~
@@ -45,7 +45,7 @@ int main(int argc, char** argv) {
 ```
 Modify corresponding parts in the package.xml and CMakeLists.txt so that the catkin tools can help you to compile the executables correctly.
 
-You can specify additional locations of header files, declare C++ executables and anything else you want to control in the **Build** part of the **CMakeLists.txt** file. For example, in this example, we only need to declare one C++ exectable named hello_world_node and link the catkin library to the exectable.
+You can specify additional locations of header files, declare C++ executables and anything else you want to control in the **Build** part of the **CMakeLists.txt** file. For example, in this example, we only need to declare one C++ executable named hello_world_node and link the catkin library to the executable.
 ```CMake
 ###########
 ## Build ##

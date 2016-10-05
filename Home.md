@@ -7,7 +7,7 @@ Here is the documentation for installation of [Indigo](http://wiki.ros.org/indig
 ## 0.1 Installing Catkin Command Line Tools
 Here is the documentation for [catkin_tools](https://catkin-tools.readthedocs.io/en/latest/index.html).
 
-## 1. Hellow World
+## 1. Hello World
 Open a terminal (ctrl+alt+t). Copy and paste the following codes into your terminal. Please modify the maintainer's name and email, and also the author's name and email.
 ```Shell
 # create catkin workspace

@@ -4,6 +4,11 @@ Theoretically, you can install ROS under any Debian-based Linux distributions. H
 ## 0.1 Installing ROS
 Here is the documentation for installation of [Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) and [Jade](http://wiki.ros.org/jade/Installation/Ubuntu). You can also install the latest version, but the codes in this tutorial are only tested with **Indigo** and **Jade**.
 
+If you encounter any issues with adding the key, please use the following command:
+```Shell
+wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
+```
+
 ## 0.1 Installing Catkin Command Line Tools
 Here is the documentation for [catkin_tools](https://catkin-tools.readthedocs.io/en/latest/index.html).
 
